@@ -2,7 +2,7 @@
 
 **Fix XSS: 40–50% of all reported WordPress plugin and theme vulnerabilities.**
 
-Cross-site scripting (XSS), a way to get an attacker's `<script>` onto your page, is the most-reported kind of WordPress vulnerability: 40–50% of all reported plugin and theme vulnerabilities in recent years, per [Patchstack](https://patchstack.com/database/statistics/wordpress/all). WP Strict CSP makes the browser refuse any script that doesn't carry the page's one-time nonce, so an injected one does nothing, even while the plugin it came through is still unpatched.
+Cross-site scripting (XSS), a way to get an attacker's `<script>` onto your page, has been the most-reported kind of WordPress vulnerability in recent years ([Patchstack](https://patchstack.com/database/statistics/wordpress/all)). WP Strict CSP makes the browser refuse any script that doesn't carry the page's one-time nonce, so an injected one does nothing, even while the plugin it came through is still unpatched.
 
 A nonce-based, strict Content Security Policy for WordPress front ends, as a single must-use plugin.
 Companion code for the post [Strict CSP for WordPress](https://ryan-iguchi.com/blog/fixing-wordpress-for-csp).
