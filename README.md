@@ -1,6 +1,6 @@
 # WP Strict CSP
 
-**Fix WordPress's most-reported security hole: injected scripts.**
+**Fix XSS: 40–50% of all reported WordPress plugin and theme vulnerabilities.**
 
 Cross-site scripting (XSS), a way to get an attacker's `<script>` onto your page, is the most-reported kind of WordPress vulnerability: 40–50% of all reported plugin and theme vulnerabilities in recent years, per [Patchstack](https://patchstack.com/database/statistics/wordpress/all). WP Strict CSP makes the browser refuse any script that doesn't carry the page's one-time nonce, so an injected one does nothing, even while the plugin it came through is still unpatched.
 
