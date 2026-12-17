@@ -7,6 +7,15 @@ Cross-site scripting (XSS), a way to get an attacker's `<script>` onto your page
 A nonce-based, strict Content Security Policy for WordPress front ends, as a single must-use plugin.
 Companion code for the post [Strict CSP for WordPress](https://ryan-iguchi.com/blog/fixing-wordpress-for-csp).
 
+## Read more on my blog
+
+- **[Strict CSP for WordPress](https://ryan-iguchi.com/blog/fixing-wordpress-for-csp)**: the walkthrough this plugin comes from
+- [Why your WordPress site needs a Content Security Policy](https://ryan-iguchi.com/blog/why-your-wordpress-site-needs-a-strict-content-security-policy-for-enhanced-secu)
+- [Why I don't use unsafe-inline, and you shouldn't either](https://ryan-iguchi.com/blog/why-i-dont-use-unsafe-inline-and-you-shouldnt-either)
+- [Hashes and nonces: building a strict CSP](https://ryan-iguchi.com/blog/hashes-and-nonces-building-a-strict-csp)
+- [CSP: hashes vs nonces](https://ryan-iguchi.com/blog/csp-hashes-vs-nonces)
+- [What is the difference between XSS and CSRF?](https://ryan-iguchi.com/blog/what-is-the-difference-between-xss-and-csrf)
+
 ## What it does
 
 - Sends `Content-Security-Policy` on front-end requests (skips `is_admin()`), with one random nonce per request.
